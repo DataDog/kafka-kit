@@ -105,7 +105,7 @@ Flags:
       --sub-affinity                  Replacement broker substitution affinity
       --topics string                 Rebuild topics (comma delim. list) by lookup in ZooKeeper
       --topics-exclude string         Exclude topics
-      --use-meta                      Use broker metadata in placement constraints (default true)
+      --use-broker-meta               Use broker metadata in placement constraints (default true)
 
 Global Flags:
       --ignore-warns               Produce a map even if warnings are encountered [TOPICMAPPR_IGNORE_WARNS]
